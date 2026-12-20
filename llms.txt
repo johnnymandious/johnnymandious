@@ -11,6 +11,7 @@
 
 ## Posts
 
+- [The frontier is locked up tight](https://johnnymandious.com/posts/the-frontier-is-locked-up-tight.html) (2026-12-20): Anthropic will stop the next Claude from helping build new AIs, but its own internal models keep that power. The right call, or a race to a permanent underclass?
 - [2027 could be the biggest leap yet](https://johnnymandious.com/posts/2027-could-be-the-biggest-leap-yet.html) (2026-12-20): Anthropic now runs 43,000 AI agents to 5,300 staff, and Burnham wants Britain to build its own AI. Why I think 2027 could be the biggest leap we’ve ever seen.
 - [Is the internet about to be insecure?](https://johnnymandious.com/posts/is-the-internet-about-to-be-insecure.html) (2026-12-03): Top tech companies warn AI breakthroughs are undermining the encryption the internet runs on. Is the internet about to be insecure, and what comes next?
 - [RSI has already started](https://johnnymandious.com/posts/rsi-has-already-started.html) (2026-11-14): METR finds Anthropic’s AI progress running 1.9x faster and Claude now leading 26% of model R&D. Has recursive self-improvement (RSI) already started?
