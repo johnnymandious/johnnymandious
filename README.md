@@ -13,7 +13,7 @@ The source for [johnnymandious.com](https://johnnymandious.com/): art and an AI 
 | `404.html` | Not-found page (uses root-relative links because GitHub Pages serves it at any path) |
 | `blog.html`, `journal.html`, `longevity.html` | Old addresses that redirect to the homepage. `blog.html` keeps any `#entry` or `?q=` search on the way |
 
-Supporting files: `journal.css` (all styling), `timeline.js` (blog search and filters), `art-gallery.js` (lightbox), `post.js` (reading progress bar, copy-link and native share buttons).
+Supporting files: `journal.css` (all styling), `timeline.js` (blog search and filters), `eci-chart.js` (hover readout for the ECI chart on the homepage), `art-gallery.js` (lightbox), `post.js` (reading progress bar, copy-link and native share buttons).
 
 ## SEO files
 
@@ -25,6 +25,10 @@ Supporting files: `journal.css` (all styling), `timeline.js` (blog search and fi
 - Icons: `favicon.svg`, `favicon.ico`, `apple-touch-icon.png` and `site.webmanifest` with icons in `assets/brand/`. `assets/brand/og-*.jpg` are the share images for pages that have no cover.
 
 All absolute URLs use `https://johnnymandious.com/`. If the domain changes, search and replace it across the repository.
+
+## Updating the ECI chart
+
+The homepage chart shows each record on the [Epoch Capabilities Index](https://epoch.ai/eci), using [Epoch's scores](https://epoch.ai/data/eci_scores.csv). Epoch re-scores older models over time, so refresh every point together. In `index.html`, update the line's `<path>`, the labelled dots, the table rows, the chart's `aria-label` and the "checked" date. Positions are percentages: `x` runs from 1 January 2023 to 1 January 2027, and `y` from 180 at the top to 120 at the bottom. The hover readout reads the table.
 
 ## Adding a new blog post
 
