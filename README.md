@@ -28,7 +28,7 @@ All absolute URLs use `https://johnnymandious.com/`. If the domain changes, sear
 
 ## Updating the ECI chart
 
-The homepage chart shows each record on the [Epoch Capabilities Index](https://epoch.ai/eci), using [Epoch's scores](https://epoch.ai/data/eci_scores.csv). Epoch re-scores older models over time, so refresh every point together. In `index.html`, update the line's `<path>`, the labelled dots, the table rows, the chart's `aria-label` and the "checked" date. Positions are percentages: `x` runs from 1 January 2023 to 1 January 2027, and `y` from 180 at the top to 120 at the bottom. The hover readout reads the table.
+The homepage chart shows each record by a publicly available model (skip rows marked "Limited access") on the [Epoch Capabilities Index](https://epoch.ai/eci), using [Epoch's scores](https://epoch.ai/data/eci_scores.csv). Epoch re-scores older models over time, so refresh every point together. In `index.html`, update the line's `<path>`, the labelled dots, the table rows, the chart's `aria-label` and the "checked" date. Positions are percentages: `x` runs from 1 January 2023 to 1 January 2027, and `y` from 180 at the top to 120 at the bottom. The hover readout reads the table.
 
 ## Adding a new blog post
 
